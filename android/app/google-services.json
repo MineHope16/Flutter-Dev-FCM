@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "820707965228",
+    "project_id": "flutter-dev-11470",
+    "storage_bucket": "flutter-dev-11470.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820707965228:android:94f45873d686c9166d9489",
+        "android_client_info": {
+          "package_name": "com.example.firebase_authentication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "820707965228-t39tc4n93f8apqnl6aofpmb8pgaoa0sj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase_authentication",
+            "certificate_hash": "d605a1266f4ddfc55a1c74f39d05a60b3ec6255d"
+          }
+        },
+        {
+          "client_id": "820707965228-ep0j3kc2i9s7fnp4fa83vobg3fmkdiso.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjcXk0l1aAlg9zI9TDxc9A1tM6IHgGb3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "820707965228-ep0j3kc2i9s7fnp4fa83vobg3fmkdiso.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820707965228:android:1a0eaa8b6b9838c26d9489",
+        "android_client_info": {
+          "package_name": "com.example.flutter_fcm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "820707965228-ep0j3kc2i9s7fnp4fa83vobg3fmkdiso.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjcXk0l1aAlg9zI9TDxc9A1tM6IHgGb3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "820707965228-ep0j3kc2i9s7fnp4fa83vobg3fmkdiso.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
